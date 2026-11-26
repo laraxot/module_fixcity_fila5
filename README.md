@@ -1,75 +1,68 @@
 ---
-title: "README"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "README"
-issues: []
-discussions: []
+title: "Fixcity"
+type: module-readme
+status: active
+created: 2026-12-05
+updated: 2026-12-05
+tags: [fixcity, tickets, civic, segnalazioni, laravel-module]
 ---
 
-# 🏛️ Fixcity
+<div align="center">
 
-[![Domain-Ticket](https://img.shields.io/badge/Domain-Civic%20Tickets-008758.svg)](#)
-[![Laravel 12](https://img.shields.io/badge/Laravel-12-red.svg)](https://laravel.com/)
-[![Filament 5](https://img.shields.io/badge/Filament-5-ffab00.svg)](https://filamentphp.com/)
-[![PHP 8.4+](https://img.shields.io/badge/PHP-8.4+-777BB4.svg)](https://php.net/)
-[![PHPStan Level 10](https://img.shields.io/badge/PHPStan-Level%2010-brightgreen.svg)](https://phpstan.org/)
-[![PSR-12](https://img.shields.io/badge/Code-PSR--12-blue.svg)](https://www.php-fig.org/psr/psr-12/)
-[![Strict Types](https://img.shields.io/badge/PHP-strict__types-1-informational.svg)](#)
-[![Laraxot Modules](https://img.shields.io/badge/Architecture-Modular-purple.svg)](#)
-[![FixCity Platform](https://img.shields.io/badge/Platform-FixCity-008758.svg)](#)
+# Fixcity
 
-> **Segnalazioni che funzionano.** Ticket, wizard multi-step, stati e workflow pensati per il comune — non per un altro SaaS.
+**Segnalazioni dei cittadini: ticket tracciabili per applicazioni civiche Laravel**
 
----
+[![PHP](https://img.shields.io/badge/PHP-%5E8.1-777BB4.svg)](https://php.net)
+[![Laravel](https://img.shields.io/badge/Laravel-13.x-FF2D20.svg)](https://laravel.com)
+[![Filament](https://img.shields.io/badge/Filament-5.x-FFAB00.svg)](https://filamentphp.com)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](composer.json)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contribuire)
 
-title: "README"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "README"
-issues: []
-discussions: []
-## Perché esiste
+<img src="https://raw.githubusercontent.com/laraxot/module_fixcity_fila5/dev/docs/manuale/img/cittadini-01-pagina-iniziale.png" alt="Pagina iniziale del front office Fixcity" width="880">
 
-È il modulo **dominio** di FixCity: trasforma la segnalazione del cittadino in ticket tracciabili, misurabili e gestibili dagli operatori.
+</div>
 
-## Superpoteri
+Modulo Laravel del **dominio Fixcity**: trasforma la segnalazione del cittadino in ticket tracciabili, gestibili dagli operatori tramite wizard multi-step e pannello Filament.
 
-- Wizard creazione segnalazione (privacy → dati → riepilogo) con Filament 5
-- Stati ticket, tipologie e filtri allineati a Design Comuni
-- Actions Queable + ViewModel — zero Controller MVC
-- Integrazione mappa Geo e frontoffice tema Sixteen
+È un package standalone: l'applicazione ospite decide branding, tema, ruoli, mappe e configurazione. Il modulo possiede le segnalazioni (ticket); mappe e picker coordinate restano al modulo Geo, il layout e i blocchi al tema, le pagine dinamiche al modulo Cms.
 
-## Certificazioni
+## Cosa fa
 
-| Certificazione | Stato |
-|----------------|-------|
-| PHPStan livello 10 | Target progetto |
-| `declare(strict_types=1)` | Su nuovo codice PHP |
-| Filament 5 + XotBase | Admin enterprise |
-| Test PHPUnit / Pest | Suite modulo |
-| Documentazione wiki | Cartella `docs/` |
-
-## Vuoi entrare nel team?
-
-Se ami la **business logic civica** e il codice tipizzato, qui si gioca la partita.
-
-Stack frontoffice: **Tailwind · Alpine · Lit · DaisyUI · Flowbite · Filament v5** — vedi [STORY-133](../../../docs/stories/STORY-133-frontend-stack-religion-tailwind-alpine-lit.md).
-
----
+- **Wizard di creazione segnalazione** multi-step (privacy → dati → riepilogo) in Filament
+- **Stati, priorità e tipologie** del ticket con enum dedicati
+- **Area personale** e pagine di tracciamento segnalazione
+- **Logica di dominio in Queueable Actions** (`app/Actions/`), nessun Controller MVC
+- **Pannello admin** ticket su `/fixcity/admin/tickets`
+- **Manuale d'uso** per cittadini, operatori, supervisori e amministratori in `docs/manuale/` (Markdown + PDF)
 
 ## Documentazione
 
-| Lingua | Link |
-|--------|------|
-| 🇮🇹 Presentazione | Questo file (`README.md`) |
-| 🇬🇧 Business card | [docs/readme-en.md](./docs/readme-en.md) |
-| 📚 Wiki tecnica | [./docs/wiki/](./docs/) |
+| Risorsa | Link |
+|---|---|
+| Mappa operativa | [docs/00-INDEX.md](docs/00-INDEX.md) |
+| Panoramica del modulo | [docs/README.md](docs/README.md) |
+| Manuale d'uso | [docs/manuale/](docs/manuale/README.md) |
+| Decisioni architetturali (ADR) | [docs/adr/](docs/adr/) |
+| Contratti | [docs/contracts/](docs/contracts/) |
+| Story di sviluppo | [docs/stories/](docs/stories/) |
+| Changelog | [CHANGELOG.md](CHANGELOG.md) |
+| Leggi del repository | [.github/README.md](.github/README.md) |
+
+## Sviluppo
+
+- Branch di lavoro: `dev` (mai creare branch aggiuntivi)
+- Stack: PHP, Laravel 13, Filament 5, Livewire/Folio per il front office
+- PHPStan con la configurazione dell'applicazione ospite; i test girano nel contesto Laravel host
+- Documentazione in `docs/`: massimo 100 file `.md`, nomi in kebab-case senza date nel filename
+
+## Contribuire
+
+1. Apri una issue su [GitHub](https://github.com/laraxot/module_fixcity_fila5/issues) per proporre modifiche
+2. Commit con [Conventional Commits](https://www.conventionalcommits.org/) citando l'issue: `docs(readme): ... (#N)`
+3. I test vengono eseguiti nell'applicazione Laravel ospite
+4. Le decisioni architetturali vanno registrate in `docs/adr/`; i contratti in `docs/contracts/`
 
 ---
 
-**Modulo** `fixcity` · **Laraxot** · **FixCity Platform** · PHPStan 10 · Filament 5
+**Modulo** `fixcity` · **Laraxot ecosystem** · MIT
