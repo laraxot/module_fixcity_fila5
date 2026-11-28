@@ -1,0 +1,35 @@
+title: "[Idea FixCity] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Le idee vanno discusse prima di diventare una issue con criteri di accettazione.
+        Non pubblicare dati reali di cittadini, credenziali o valutazioni non verificate di enti.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema o opportunità
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposta, alternative e benefici
+    validations:
+      required: true
+  - type: dropdown
+    id: country
+    attributes:
+      label: Ambito
+      options:
+        - Italia e Malta
+        - Solo Italia
+        - Solo Malta
+        - Generale
+    validations:
+      required: true
+  - type: textarea
+    id: decision
+    attributes:
+      label: Decisione da discutere
+      description: "Quale ADR o scelta BMAD serve prima di implementare?"
