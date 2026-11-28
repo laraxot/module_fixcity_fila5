@@ -57,3 +57,20 @@ Sviluppo sul branch `dev`; apri una issue riproducibile o una proposta, collega 
 Ogni issue implementativa deve collegare una story/decisione, il modulo owner, criteri di accettazione, dipendenze e prove di verifica. Il catalogo geografico Italia/Malta va progettato considerando Geo, Tenant e Fixcity; il dataset non deve attivare automaticamente i tenant.
 
 Per attività automatiche e collaborazione tra agenti seguire il [contratto AGENTS.md](../AGENTS.md). Per decisioni architetturali utilizzare `docs/adr/` e `docs/contracts/`; gli audit storici restano in `archive/docs-legacy/`.
+
+### Filtri immediati per il backlog
+
+Questi sono **link a ricerche condivisibili**, non Views salvate nella UI GitHub:
+
+| Vista | Link |
+| --- | --- |
+| P0 bloccanti | [Issue aperte P0](https://github.com/laraxot/module_fixcity_fila5/issues?q=is%3Aissue%20is%3Aopen%20label%3Apriority%3AP0) |
+| Comuni Italia/Malta e tenant | [Tenant](https://github.com/laraxot/module_fixcity_fila5/issues?q=is%3Aissue%20is%3Aopen%20label%3Aarea%3Atenant) |
+| Ticket e workflow | [Ticket](https://github.com/laraxot/module_fixcity_fila5/issues?q=is%3Aissue%20is%3Aopen%20label%3Aarea%3Atickets) |
+| Foto e allegati | [Media](https://github.com/laraxot/module_fixcity_fila5/issues?q=is%3Aissue%20is%3Aopen%20label%3Aarea%3Amedia) |
+| Qualità API | [API](https://github.com/laraxot/module_fixcity_fila5/issues?q=is%3Aissue%20is%3Aopen%20label%3Aarea%3Aapi) |
+| Sicurezza | [Security](https://github.com/laraxot/module_fixcity_fila5/issues?q=is%3Aissue%20is%3Aopen%20label%3Aarea%3Asecurity) |
+| Prestazioni | [Performance](https://github.com/laraxot/module_fixcity_fila5/issues?q=is%3Aissue%20is%3Aopen%20label%3Aarea%3Aperformance) |
+| Documentazione | [Docs](https://github.com/laraxot/module_fixcity_fila5/issues?q=is%3Aissue%20is%3Aopen%20label%3Aarea%3Adocs) |
+
+Per creare le Views persistenti e il Project usare la [roadmap di governance #88](https://github.com/laraxot/module_fixcity_fila5/issues/88).
