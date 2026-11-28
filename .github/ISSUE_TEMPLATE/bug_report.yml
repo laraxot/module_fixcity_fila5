@@ -1,0 +1,47 @@
+name: "Bug FixCity"
+description: "Problema riproducibile nel modulo Fixcity (ticket, citizen, API, admin)"
+title: "[BUG] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Allega solo dati demo, log depurati e screenshot reali senza informazioni personali.
+        Indica se il difetto appartiene al modulo Fixcity, al tema Civic o a Geo/Tenant.
+  - type: input
+    id: version
+    attributes:
+      label: Versione e contesto
+      description: "Branch dev, commit, PHP, Laravel, browser, tenant demo"
+    validations:
+      required: true
+  - type: dropdown
+    id: country
+    attributes:
+      label: Paese
+      options:
+        - Italia
+        - Malta
+        - Entrambi
+        - Non pertinente
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Passi per riprodurre
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Risultato atteso
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Risultato effettivo e prove
+      description: "Log anonimizzati, screenshot reali e riferimenti a test"
+    validations:
+      required: true
