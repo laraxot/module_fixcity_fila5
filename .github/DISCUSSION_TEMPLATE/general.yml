@@ -1,0 +1,17 @@
+title: "[Confronto FixCity] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Discussioni generali sulla roadmap, BMAD, Second Brain e collaborazione.
+        I fatti tecnici vanno collegati a issue, test e fonti riproducibili.
+  - type: textarea
+    id: topic
+    attributes:
+      label: Argomento
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: Link a issue, ADR o fonti

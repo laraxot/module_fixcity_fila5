@@ -1,0 +1,22 @@
+title: "[Q&A FixCity] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Usa Q&A per chiedere aiuto su Fixcity e le integrazioni Geo, Tenant e Civic.
+        Per bug riproducibili usa Issues.
+  - type: textarea
+    id: question
+    attributes:
+      label: Domanda
+    validations:
+      required: true
+  - type: input
+    id: context
+    attributes:
+      label: Contesto
+      description: "Modulo, branch, versione e ambiente demo (senza segreti)"
+  - type: textarea
+    id: attempts
+    attributes:
+      label: Verifiche già effettuate

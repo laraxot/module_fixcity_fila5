@@ -1,0 +1,52 @@
+name: "Funzionalità o miglioramento"
+description: "Proposta con ownership, BMAD, Second Brain e criteri verificabili"
+title: "[FEATURE] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: why
+    attributes:
+      label: Problema e valore per cittadini o enti
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Soluzione e alternative
+    validations:
+      required: true
+  - type: dropdown
+    id: owner
+    attributes:
+      label: Modulo proprietario
+      options:
+        - Fixcity — dominio ticket
+        - Geo — dati territoriali
+        - Tenant — isolamento e tenant
+        - Civic — interfaccia pubblica
+        - Da decidere con ADR
+    validations:
+      required: true
+  - type: dropdown
+    id: country
+    attributes:
+      label: Paese
+      options:
+        - Italia e Malta
+        - Italia
+        - Malta
+        - Non pertinente
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Criteri di accettazione
+      description: "Includere test, sicurezza, accessibilità, localizzazione e dati di verifica"
+    validations:
+      required: true
+  - type: textarea
+    id: bmad
+    attributes:
+      label: BMAD e Second Brain
+      description: "Link a story, ADR, contratto dati e fonti affidabili"

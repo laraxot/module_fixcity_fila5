@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: "Discussioni e domande"
+    url: "https://github.com/laraxot/module_fixcity_fila5/discussions"
+    about: "Per idee, decisioni di design e domande non ancora trasformate in task"
+  - name: "Cities Italia + Malta"
+    url: "https://github.com/laraxot/module_fixcity_fila5/issues/86"
+    about: "Requisiti ufficiali per l'anagrafica completa dei Comuni e Local Councils"
