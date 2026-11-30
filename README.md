@@ -7,8 +7,6 @@ updated: 2026-12-05
 tags: [fixcity, tickets, civic, segnalazioni, laravel-module]
 ---
 
-<div align="center">
-
 # Fixcity
 
 **Segnalazioni dei cittadini: ticket tracciabili per applicazioni civiche Laravel**
@@ -20,8 +18,6 @@ tags: [fixcity, tickets, civic, segnalazioni, laravel-module]
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contribuire)
 
 <img src="https://raw.githubusercontent.com/laraxot/module_fixcity_fila5/dev/docs/manuale/img/cittadini-01-pagina-iniziale.png" alt="Pagina iniziale del front office Fixcity" width="880">
-
-</div>
 
 Modulo Laravel del **dominio Fixcity**: trasforma la segnalazione del cittadino in ticket tracciabili, gestibili dagli operatori tramite wizard multi-step e pannello Filament.
 
