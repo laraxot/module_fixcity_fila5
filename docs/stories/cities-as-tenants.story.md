@@ -37,7 +37,9 @@ status: review
   azioni importa, verifica dominio (riga e massa, in coda oltre 10), scheda e form con onboarding.
 - Traduzioni it, en, de, es (`city.php`, `city_domain_issue_enum.php`).
 - `cities.csv`: 7.896 Comuni ISTAT + 68 Local Councils, costruito da `build_cities.py` il 2026-12-03 con verifica
-  dal vivo dei domini.
+  dal vivo dei domini. Esito: 61 domini che non esistono (DNS, confermato con DNS-over-HTTPS), 109 certificati HTTPS
+  non validi, 99 siti che rispondono con un errore HTTP, 123 che rimandano a un altro dominio, 21 Comuni senza sito,
+  539 nomi fuori dallo standard AgID. I ~1.000 «connection reset» misurati da fuori Italia sono esclusi (geoblocco).
 
 ## Verifica (2026-12-03, PHP 8.4.27, MariaDB 10.11 usa-e-getta)
 

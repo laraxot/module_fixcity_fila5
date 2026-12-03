@@ -77,5 +77,11 @@ Etichette in `lang/*/city_domain_issue_enum.php`; bloccanti in grassetto.
 | `redirects_to_other_domain` | verifica | il sito rimanda a un altro dominio |
 | `served_over_http` | verifica | la pagina finale e' in chiaro |
 
+Nel CSV del 2026-12-03 non ci sono `connection_error` ne' `timeout`: misurati da un server fuori Italia, circa
+1.000 siti di Comuni chiudevano la connessione (geoblocco degli hosting), un falso errore per chi li visita dall'Italia.
+Restano gli esiti indipendenti dal punto di misura (DNS confermato con DNS-over-HTTPS, certificato, status HTTP,
+redirect). Il controllo completo lo fa `CheckCityDomainAction` dal backoffice, cioe' dal server di produzione;
+`--keep-network-errors` li conserva quando il builder gira dall'Italia.
+
 La verifica del builder usa al massimo 8 connessioni parallele e riprova una volta gli errori di rete: con 64
 connessioni molti hosting chiudevano la connessione e circa 1.500 Comuni risultavano falsamente irraggiungibili.

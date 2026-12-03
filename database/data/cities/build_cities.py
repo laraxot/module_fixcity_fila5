@@ -349,6 +349,7 @@ def main() -> None:
     parser.add_argument("--check-domains", action="store_true")
     # Oltre ~8 connessioni parallele molti hosting dei Comuni (e i proxy) chiudono la connessione: falsi errori.
     parser.add_argument("--workers", type=int, default=8)
+    parser.add_argument("--keep-network-errors", action="store_true", help="tieni connection_error e timeout (solo se misuri dall'Italia)")
     args = parser.parse_args()
 
     rows = build_italy(args.raw) + build_malta(args.raw)
@@ -374,7 +375,10 @@ def main() -> None:
             if r["website_url"] in results:
                 status, final, issues = results[r["website_url"]]
                 r["domain_http_status"], r["domain_final_url"], r["domain_checked_at"] = status, final, checked_at
-                r["domain_issues"] += issues
+                # Reset e timeout dipendono da dove si misura: molti hosting dei Comuni chiudono le connessioni
+                # dall'estero (verificato con curl da un server fuori Italia). Nel CSV restano solo gli esiti che
+                # non dipendono dal punto di misura; il resto lo misura CheckCityDomainAction dal server di produzione.
+                r["domain_issues"] += [i for i in issues if args.keep_network_errors or i not in ("connection_error", "timeout")]
 
     with args.out.open("w", encoding="utf-8", newline="") as handle:
         writer = csv.DictWriter(handle, fieldnames=COLUMNS, extrasaction="raise")
