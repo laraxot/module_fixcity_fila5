@@ -8,7 +8,8 @@ qmd: "city tenant onboarding ente.php istanza comune provisioning"
 issues:
   - "https://github.com/laraxot/module_fixcity_fila5/issues/86"
   - "https://github.com/laraxot/module_fixcity_fila5/issues/278"
-discussions: []
+discussions:
+  - "https://github.com/laraxot/module_fixcity_fila5/discussions/279"
 status: in-progress
 ---
 
