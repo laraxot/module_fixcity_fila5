@@ -10,6 +10,7 @@ A contract describes an existing public operation or boundary. It names the owne
 - [build-ticket-public-image-urls-action](build-ticket-public-image-urls-action.md)
 - [can-view-ticket-media-action](can-view-ticket-media-action.md)
 - [change-status](change-status.md)
+- [city-catalog](city-catalog.md)
 - [change-ticket-priority-action](change-ticket-priority-action.md)
 - [create-ticket-action](create-ticket-action.md)
 - [delete-ticket-action](delete-ticket-action.md)

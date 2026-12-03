@@ -31,6 +31,7 @@ Se il codice contraddice la decisione si aggiunge `## Stato attuale` con la prov
 - [0003-public-ticket-detail-route-ownership](0003-public-ticket-detail-route-ownership.md): il dettaglio pubblico `/tickets/{id}` e' un contenitore CMS, i dati li governa `BuildPublicTicketDetailAction`.
 - [0004-route-trans-cache-deploy](0004-route-trans-cache-deploy.md): il deploy usa `route:trans:cache` (una cache per lingua) con ripiego su `route:clear`.
 - [0005-ticket-lifecycle-is-action-owned](0005-ticket-lifecycle-is-action-owned.md): creazione, assegnazione, stato e comunicazioni di un ticket passano da Action e Policy.
+- [0006-cities-catalog-and-tenant](0006-cities-catalog-and-tenant.md): il catalogo degli enti-cliente (`City`, Comuni IT + Local Councils MT) e' di Fixcity, alimentato da un CSV versionato costruito dalle fonti ufficiali.
 
 Altri file della cartella: `0000-template.md` (modello, non e' una decisione: usa ancora `date:` e "Contesto e problema"), `index.md` (inventario generato).
 

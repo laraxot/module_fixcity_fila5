@@ -19,6 +19,13 @@ This directory routes to the active documentation roots for the Laravel modules 
 [`manuale/`](manuale/README.md): guide per cittadini, operatori, supervisori e amministratori, in Markdown con screenshot e
 in PDF (`manuale/pdf/`, anche in un unico file). I PDF si rigenerano con `python3 manuale/build-pdf.py`.
 
+## Enti cliente (City)
+
+I Comuni italiani e i Local Councils maltesi che possono diventare tenant: modello `City`, catalogo completo in
+`database/data/cities/cities.csv`, import CSV/Excel e verifica del dominio ufficiale dal backoffice (Enti).
+Perche': [ADR 0006](adr/0006-cities-catalog-and-tenant.md); regole: [contratto](contracts/city-catalog.md); lavoro:
+[story](stories/cities-as-tenants.story.md).
+
 ## Fixcity: identita, ownership e limiti (verificato nel codice il 2026-10-14)
 
 - **Identita**: modulo nwidart `Fixcity` (alias `fixcity`, namespace `Modules\Fixcity`, package `laraxot/module_fixcity_fila5`, repo git separato). Provider in `module.json`: `Providers/FixcityServiceProvider` e `Providers/Filament/AdminPanelProvider`. `php artisan module:list` lo mostra `Enabled`.

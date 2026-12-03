@@ -15,7 +15,8 @@ class FixcityDatabaseSeeder extends Seeder
 {
     public function run(): void
     {
-        $this->call(FaqSeeder::class);
+        // Dati reali, validi in ogni ambiente: FAQ e catalogo degli enti (Comuni IT, Local Councils MT).
+        $this->call([FaqSeeder::class, CitiesFromCsvSeeder::class]);
 
         if (! app()->environment(['local', 'testing', 'demo'])) {
             if ($this->command !== null) {
